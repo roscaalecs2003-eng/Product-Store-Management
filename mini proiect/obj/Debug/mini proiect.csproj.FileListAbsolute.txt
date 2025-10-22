@@ -1,0 +1,12 @@
+C:\Users\user\Desktop\mini proiect\mini proiect\obj\Debug\mini proiect.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\mini proiect\mini proiect\obj\Debug\mini_proiect.Properties.Resources.resources
+C:\Users\user\Desktop\mini proiect\mini proiect\obj\Debug\mini proiect.csproj.GenerateResource.cache
+C:\Users\user\Desktop\mini proiect\mini proiect\obj\Debug\mini proiect.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\mini proiect\mini proiect\bin\Debug\mini proiect.exe.config
+C:\Users\user\Desktop\mini proiect\mini proiect\bin\Debug\mini proiect.exe
+C:\Users\user\Desktop\mini proiect\mini proiect\bin\Debug\mini proiect.pdb
+C:\Users\user\Desktop\mini proiect\mini proiect\bin\Debug\System.Data.SqlClient.dll
+C:\Users\user\Desktop\mini proiect\mini proiect\bin\Debug\System.Data.SqlClient.xml
+C:\Users\user\Desktop\mini proiect\mini proiect\obj\Debug\mini pro.0B629C86.Up2Date
+C:\Users\user\Desktop\mini proiect\mini proiect\obj\Debug\mini proiect.exe
+C:\Users\user\Desktop\mini proiect\mini proiect\obj\Debug\mini proiect.pdb
